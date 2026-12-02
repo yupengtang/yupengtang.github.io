@@ -29,21 +29,19 @@ Education
 * **Master of Science in Computational Science and Engineering (Applied Mathematics)**, Georgia Institute of Technology, Aug. 2023 – May 2026
 * **Bachelor of Engineering in Artificial Intelligence**, Shandong University, Sep. 2019 – Jun. 2023
 
-Selected Publications & Manuscripts
+Selected Publications
 ======
 
 * **Y. Tang**, M. Lin. “[When Expert Disagreement Hurts: Prestige and Selectivity in LLM Decision Revision](https://arxiv.org/abs/2611.16694).” Conference on Neural Information Processing Systems (**NeurIPS**), 2026. Accepted.
-* **Y. Tang**, M. Lin. *Measure before You Rank: Estimand-Aware Calibration of LLM Judge Panels*. **AAAI 2027**; the submission has already passed the first round of review (Phase 1).
-* **Y. Tang**. *TRACE: Typed Repair with Abstention for Corrupted Evidence in Frozen Multimodal World Models*. **AAAI 2027**; the submission has already passed the first round of review (Phase 1).
-* **Y. Tang**. *Group-Relative Post-Training Erases Rare Futures: Distribution-Correct Reinforcement Learning for World Models*. **CVPR 2027**, under review.
-* **Y. Tang**, M. Lin. *Retrieved but Ignored: How Vision-Language Models Use Images and Text in Multimodal RAG*. **CVPR 2027**, under review.
+* **Y. Tang**. “TRACE: Typed Repair with Abstention for Corrupted Evidence in Frozen Multimodal World Models.” AAAI Conference on Artificial Intelligence (**AAAI**), 2027. Accepted.
+* **Y. Tang**. “EventBound-Lit: Do Language Models Track Narrative Transitions or Surface Form?” AAAI Conference on Artificial Intelligence (**AAAI**), 2027. Accepted.
 
 Research Experience
 ======
 
 ## Research Intern
 
-**Stanford University** \| Stanford, CA (Hybrid) \| Oct. 2026 – Present
+**Stanford University** \| Stanford, CA \| Sep. 2026 – Present
 
 With Dr. Yang M. Liu and Prof. F. Vankee Lin at the CogT Lab.
 
@@ -56,9 +54,9 @@ With Dr. Yang M. Liu and Prof. F. Vankee Lin at the CogT Lab.
 
 With Prof. Mingfeng Lin, alongside several independent projects. Research Assistant through May 2026, now continuing as an affiliate researcher.
 
-* **Reliability and evaluation:** Designed a controlled audit of how LLMs revise answers under disagreement with the evidence held fixed: across 1,989 medical, scientific, and legal decisions, expert disagreement cut accuracy by up to 16.1 points (NeurIPS 2026; [Project page](https://yupengtang.github.io/when-expert-disagreement-hurts/)). Developed ACT-Council, a Bradley-Terry aggregator that learns each LLM judge's reliability by domain; its domain-conditioned probabilities halved the Brier score on RewardBench (0.142 to 0.071) and flagged injected adversarial judges as least reliable in 93% of task cells.
-* **Post-training and test-time scaling:** Demonstrated that GRPO post-training narrows the predictive distribution of video world models and erases rare outcomes, and derived DCPT, a one-line correction that was the only proper-score variant to keep the distribution intact on four pretrained world models up to 4B parameters. Proved that pass@K, the standard test-time scaling metric, can rank systems opposite to the majority-vote accuracy they deliver in deployment, and derived sharp bounds that predict deployed accuracy from a fraction of the sampling budget.
-* **Multimodal reasoning:** Developed TRACE, a repair layer for frozen multimodal world models that identifies the type of evidence corruption and either repairs it or abstains; without retraining the base model, it raised future-audio retrieval R@1 from 39.6% to 51.8% and video R@1 from 73.0% to 77.4%. Benchmarked 10 vision-language models (2B to 38B) on whether they use retrieved evidence, and found that they rely on whichever channel is cheapest to read and ignore image-only evidence unless the same information also appears in text.
+* **Reliability and evaluation:** Designed a controlled audit of how LLMs revise answers under disagreement with the evidence held fixed: across 1,989 medical, scientific, and legal decisions, expert disagreement cut accuracy by up to 16.1 points (NeurIPS 2026; [Project page](https://yupengtang.github.io/when-expert-disagreement-hurts/)). Built EventBound-Lit, a benchmark of 1,301 typed sentence gaps from 60 literary texts, and tested 33 open language models on it: a classifier that sees only surface features beats their best transition signal (0.507 vs. 0.242 nAUPRC), so most apparent narrative tracking is surface form (AAAI 2027).
+* **Post-training and test-time scaling:** Demonstrated that GRPO post-training narrows the predictive distribution of video world models and erases rare outcomes, and derived DCPT, a three-line correction that was the only proper-score variant to keep the distribution intact on four pretrained world models up to 4B parameters. Proved that pass@K, the standard test-time scaling metric, can rank systems opposite to the majority-vote accuracy they deliver in deployment, and derived sharp bounds that predict deployed accuracy from a fraction of the sampling budget.
+* **Multimodal reasoning:** Developed TRACE, a repair layer for frozen multimodal world models that identifies the type of evidence corruption and either repairs it or abstains; without retraining the base model, it raised future-audio retrieval R@1 from 39.6% to 51.8% and video R@1 from 73.0% to 77.4% (AAAI 2027). Benchmarked 10 vision-language models (2B to 38B) on whether they use retrieved evidence, and found that they rely on whichever channel is cheapest to read and ignore image-only evidence unless the same information also appears in text.
 
 ## Research Assistant
 
@@ -67,7 +65,7 @@ With Prof. Mingfeng Lin, alongside several independent projects. Research Assist
 With Prof. Patrick Kastner.
 
 * **LLM-assisted scientific screening:** Designed exclusion-only, inclusion-only, and multi-stage pipelines for 900+ papers; evaluated Qwen2.5-72B and GPT-OSS-120B against human adjudication using precision, recall, F1, confusion matrices, and disagreement analysis. Scaled inference to 96 GPU workers across H100/H200 clusters, resolving failures involving Ollama, MXFP4 quantization, and constrained JSON decoding.
-* **Urban microclimate modeling:** Built and benchmarked a two-stage forecasting and spatial-transfer framework on 865K+ observations, with a leakage-audited protocol that holds out the target station and the target year together, five-seed ablations, and hierarchical bootstrap inference. A tuned linear baseline led under average conditions; the neural model reduced six-hour RMSE from 4.88°C to 4.59°C in the hottest decile. This work led to a first-author Q1 SCI journal submission and an accepted first-author companion book chapter forthcoming in a Springer Nature edited volume.
+* **Urban microclimate modeling:** Built and benchmarked a two-stage forecasting and spatial-transfer framework on 865K+ observations, with a leakage-audited protocol that holds out the target station and the target year together, five-seed ablations, and hierarchical bootstrap inference. A tuned linear baseline led under average conditions; the neural model reduced six-hour RMSE from 4.88°C to 4.59°C in the hottest decile. This work led to an accepted first-author book chapter forthcoming in a Springer Nature edited volume.
 
 ## Undergraduate Researcher
 
