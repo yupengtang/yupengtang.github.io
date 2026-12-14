@@ -32,9 +32,9 @@ Education
 Selected Publications
 ======
 
-* **Y. Tang**, M. Lin. “[When Expert Disagreement Hurts: Prestige and Selectivity in LLM Decision Revision](https://arxiv.org/abs/2611.16694).” Conference on Neural Information Processing Systems (**NeurIPS**), 2026. Accepted.
-* **Y. Tang**. “WorldTriage: Typed Evidence Repair for Multimodal World Models.” AAAI Conference on Artificial Intelligence (**AAAI**), 2027. Accepted.
-* **Y. Tang**. “EventBound-Lit: What Do Narrative Transition Scores Measure?” AAAI Conference on Artificial Intelligence (**AAAI**), 2027. Accepted.
+* **Y. Tang** and M. Lin. “[When Expert Disagreement Hurts: Prestige and Selectivity in LLM Decision Revision](https://arxiv.org/abs/2611.16694).” *Advances in Neural Information Processing Systems (NeurIPS)*, 2026.
+* **Y. Tang**. “[WorldTriage: Typed Evidence Repair for Multimodal World Models](https://arxiv.org/abs/2612.18338).” *Proceedings of the AAAI Conference on Artificial Intelligence (AAAI)*, 2027.
+* **Y. Tang**. “[EventBound-Lit: What Do Narrative Transition Scores Measure?](https://arxiv.org/abs/2612.18339)” *Proceedings of the AAAI Conference on Artificial Intelligence (AAAI)*, 2027.
 
 Research Experience
 ======
@@ -54,9 +54,9 @@ With Dr. Yang M. Liu and Prof. F. Vankee Lin at the CogT Lab.
 
 With Prof. Mingfeng Lin, alongside several independent projects. Research Assistant through May 2026, now continuing as an affiliate researcher.
 
-* **Reliability and evaluation:** Designed a controlled audit of how LLMs revise answers under disagreement with the evidence held fixed: across 1,989 medical, scientific, and legal decisions, expert disagreement cut accuracy by up to 16.1 points (NeurIPS 2026; [Project page](https://yupengtang.github.io/when-expert-disagreement-hurts/)). Built EventBound-Lit, a benchmark of 1,301 typed sentence gaps from 60 literary texts, and tested 33 open language models on it: a classifier that sees only surface features beats the LM transition score selected on development data (0.441 vs. 0.193 nAUPRC), and controlling for surface features roughly halves that score (AAAI 2027).
+* **Reliability and evaluation:** Designed a controlled audit of how LLMs revise answers under disagreement with the evidence held fixed: across 1,989 medical, scientific, and legal decisions, expert disagreement cut accuracy by up to 16.1 points (NeurIPS 2026; [Project page](https://yupengtang.github.io/when-expert-disagreement-hurts/)). Built EventBound-Lit, a benchmark of 1,301 typed sentence gaps from 60 literary texts, and tested 33 open language models on it: a classifier that sees only surface features beats the LM transition score selected on development data (0.441 vs. 0.193 nAUPRC), and controlling for surface features roughly halves that score (AAAI 2027; [Project page](https://yupengtang.github.io/eventbound-lit/)).
 * **Post-training and test-time scaling:** Demonstrated that GRPO post-training narrows the predictive distribution of video world models and erases rare outcomes, and derived DCPT, a three-line correction that was the only proper-score variant to keep the distribution intact on four pretrained world models up to 4B parameters. Proved that pass@K, the standard test-time scaling metric, can rank systems opposite to the majority-vote accuracy they deliver in deployment, and derived sharp bounds that predict deployed accuracy from a fraction of the sampling budget.
-* **Multimodal reasoning:** Developed WorldTriage, a repair layer for frozen multimodal world models that identifies the type of evidence corruption and either repairs it or abstains; without retraining the base model, it raised future-audio retrieval R@1 from 39.6% to 51.8% and video R@1 from 73.0% to 77.4% (AAAI 2027). Benchmarked 10 vision-language models (2B to 38B) on whether they use retrieved evidence, and found that they rely on whichever channel is cheapest to read and ignore image-only evidence unless the same information also appears in text.
+* **Multimodal reasoning:** Developed WorldTriage, a repair layer for frozen multimodal world models that identifies the type of evidence corruption and either repairs it or abstains; without retraining the base model, it raised future-audio retrieval R@1 from 39.6% to 51.8% and video R@1 from 73.0% to 77.4% (AAAI 2027; [Project page](https://yupengtang.github.io/worldtriage/)). Benchmarked 10 vision-language models (2B to 38B) on whether they use retrieved evidence, and found that they rely on whichever channel is cheapest to read and ignore image-only evidence unless the same information also appears in text.
 
 ## Research Assistant
 

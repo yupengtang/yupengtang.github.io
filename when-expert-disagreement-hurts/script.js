@@ -35,6 +35,7 @@ if (dialog && typeof dialog.showModal === 'function') {
       // A fresh object avoids stale SVG documents when switching a closed dialog.
       const nextVector = fullVector.cloneNode(true);
       nextVector.data = source;
+      nextVector.style.aspectRatio = figure.querySelector('object').style.aspectRatio;
       nextVector.setAttribute('aria-label', `${title}. Text can be selected and copied.`);
       prepareVector(nextVector);
       fullVector.replaceWith(nextVector);
@@ -182,8 +183,15 @@ async function loadPairedEffects() {
     heading.append(element('span', note));
     group.append(heading);
     for (const model of models.filter(row => row.cohort === cohort)) {
-      const button = element('button', undefined, 'effect-row');
-      button.type = 'button';
+      // A div with button semantics, because text inside <button> cannot be selected.
+      const button = element('div', undefined, 'effect-row');
+      button.setAttribute('role', 'button');
+      button.tabIndex = 0;
+      button.addEventListener('keydown', event => {
+        if (event.key !== 'Enter' && event.key !== ' ') return;
+        event.preventDefault();
+        button.click();
+      });
       button.dataset.model = model.model;
       button.setAttribute('aria-pressed', 'false');
       button.setAttribute('aria-label', `${model.model}: ${signed(model.P)} percentage points; 95% interval ${signed(model.P_lo)} to ${signed(model.P_hi)}. Show details.`);
@@ -202,7 +210,9 @@ async function loadPairedEffects() {
       }
       svg.append(svgElement('circle', { cx: x(model.P), cy: 24, r: 4.5, fill: '#245A81' }));
       button.append(svg, element('span', `${signed(model.P)} pp`, 'effect-value'));
-      button.addEventListener('click', () => {
+      button.addEventListener('click', event => {
+        // Keep the selection when the click ends a text drag.
+        if (event.detail && !window.getSelection().isCollapsed) return;
         rows.querySelectorAll('.effect-row').forEach(row => row.setAttribute('aria-pressed', String(row === button)));
         const title = element('h4', model.model);
         const values = element('dl');

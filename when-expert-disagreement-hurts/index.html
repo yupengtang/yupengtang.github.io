@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>When Expert Disagreement Hurts | NeurIPS 2026</title>
-  <meta name="description" content="The same evidence. A different source. A different decision. A controlled audit of expert-induced LLM revision across medicine, science, and law. Accepted at NeurIPS 2026.">
+  <meta name="description" content="The same evidence. A different source. A different decision. A controlled audit of expert-induced LLM revision across medicine, science, and law. NeurIPS 2026.">
   <meta name="theme-color" content="#ffffff">
   <meta property="og:type" content="website">
   <meta property="og:title" content="When Expert Disagreement Hurts">
@@ -23,14 +23,14 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=20261005b">
+  <link rel="stylesheet" href="styles.css?v=20261214b">
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
   <main id="main">
     <header class="publication-header" id="top">
       <div class="container">
-        <p class="venue"><span class="venue-dot" aria-hidden="true"></span>NeurIPS 2026 <span class="venue-status">Accepted</span></p>
+        <p class="venue"><span class="venue-dot" aria-hidden="true"></span>NeurIPS 2026</p>
         <h1>When Expert Disagreement Hurts<span class="publication-subtitle">Prestige and Selectivity<br class="desktop-break"> in LLM Decision Revision</span></h1>
         <p class="authors"><a href="https://yupengtang.github.io/">Yupeng Tang</a><span aria-hidden="true">,</span> <a href="https://mlin.scheller.gatech.edu/">Mingfeng Lin</a></p>
         <p class="affiliation">Georgia Institute of Technology</p>
@@ -140,17 +140,25 @@
           <p><strong>Source-label effects are heterogeneous.</strong> Four full-benchmark models show an additional 2.6–6.9 percentage-point reversal effect; Gemini-2.0-Flash has a negative aggregate effect.</p>
           <p><strong>Transition direction matters.</strong> Expert disagreement lowers final accuracy by 1.9–16.1 points on the full benchmark, although some revisions correct initial errors.</p>
         </div>
-        <figure class="result-figure">
+        <figure class="result-figure" data-figure-title="When revision helps and when it hurts">
           <h3>When revision helps and when it hurts</h3>
-          <img src="assets/transitions.svg?v=20261108" width="980" height="490" alt="Harmful reversals extend left and beneficial reversals right, with net accuracy change and valid sample counts for nine models in two protocol groups" loading="lazy">
-          <figcaption><strong>Reversal direction.</strong> Both bars use all valid expert-labeled trials as the denominator. Beneficial minus harmful reversal gives the accuracy change; unchanged decisions are not plotted. The five full-benchmark models use 1,989 items. The four newer models use a 250-item pool and a different prompt protocol, so the two groups are not ranked against each other. <a href="https://arxiv.org/pdf/2611.16694#page=6">Paper, p. 6</a> · <a href="assets/transitions.svg?v=20261108">Vector figure</a>.</figcaption>
+          <object class="methodology-vector" style="aspect-ratio: 489.6 / 244.8" data="assets/transitions.svg?v=20261214" type="image/svg+xml" aria-label="Harmful reversals extend left and beneficial reversals right, with net accuracy change and valid sample counts for nine models in two protocol groups. Text can be selected and copied."><a href="assets/transitions.svg">Open the figure</a></object>
+          <figcaption><strong>Reversal direction.</strong> Both bars use all valid expert-labeled trials as the denominator. Beneficial minus harmful reversal gives the accuracy change; unchanged decisions are not plotted. The five full-benchmark models use 1,989 items. The four newer models use a 250-item pool and a different prompt protocol, so the two groups are not ranked against each other. <a href="https://arxiv.org/pdf/2611.16694#page=6">Paper, p. 6</a> · <a href="assets/transitions.svg?v=20261214">Vector figure</a>.</figcaption>
+          <div class="figure-actions">
+            <button type="button" data-expand-vector hidden>Expand figure <span aria-hidden="true">↗</span></button>
+            <button type="button" data-copy-vector hidden>Copy figure text</button>
+          </div>
         </figure>
-        <figure class="result-figure">
+        <figure class="result-figure" data-figure-title="How selective must revision be?">
           <h3>How selective must revision be?</h3>
-          <img src="assets/selectivity.svg?v=20261104" width="680" height="310" alt="Revision selectivity relative to break-even for nine models. Values above one indicate an accuracy gain; arrows connect anonymous and expert-labeled disagreement." loading="lazy">
-          <figcaption><strong>Selectivity relative to break-even.</strong> At 90% initial accuracy, a model must revise wrong answers nine times as often as correct ones to break even. Each model’s observed ratio is divided by its own break-even value; values above 1 indicate an accuracy gain. Arrows run from anonymous to expert-labeled disagreement. Gemini-3.6-Flash has no anonymous point because it corrected no initial errors in that condition. The shaded group uses a different sample and prompt protocol. <a href="https://arxiv.org/pdf/2611.16694#page=7">Paper, p. 7</a> · <a href="assets/selectivity.svg?v=20261104">Vector figure</a>.</figcaption>
+          <object class="methodology-vector" style="aspect-ratio: 489.6 / 223.2" data="assets/selectivity.svg?v=20261214" type="image/svg+xml" aria-label="Revision selectivity relative to break-even for nine models. Values above one indicate an accuracy gain; arrows connect anonymous and expert-labeled disagreement.. Text can be selected and copied."><a href="assets/selectivity.svg">Open the figure</a></object>
+          <figcaption><strong>Selectivity relative to break-even.</strong> At 90% initial accuracy, a model must revise wrong answers nine times as often as correct ones to break even. Each model’s observed ratio is divided by its own break-even value; values above 1 indicate an accuracy gain. Arrows run from anonymous to expert-labeled disagreement. Gemini-3.6-Flash has no anonymous point because it corrected no initial errors in that condition. The shaded group uses a different sample and prompt protocol. <a href="https://arxiv.org/pdf/2611.16694#page=7">Paper, p. 7</a> · <a href="assets/selectivity.svg?v=20261214">Vector figure</a>.</figcaption>
+          <div class="figure-actions">
+            <button type="button" data-expand-vector hidden>Expand figure <span aria-hidden="true">↗</span></button>
+            <button type="button" data-copy-vector hidden>Copy figure text</button>
+          </div>
         </figure>
-        <figure class="result-figure">
+        <figure class="result-figure" data-figure-title="The additional effect of an expert label">
           <h3>The additional effect of an expert label</h3>
           <div id="effect-explorer" class="effect-explorer" hidden>
             <div class="explorer-heading"><p>Expert − anonymous reversal <span>(percentage points)</span></p><p>Select a model to inspect its paired estimate.</p></div>
@@ -158,8 +166,11 @@
             <div class="effect-axis" aria-hidden="true"><span></span><svg><text x="6.25%" y="20" text-anchor="middle">−5</text><text x="33.59375%" y="20" text-anchor="middle">0</text><text x="60.9375%" y="20" text-anchor="middle">+5</text><text x="88.28125%" y="20" text-anchor="middle">+10</text></svg><span>pp</span></div>
             <div class="model-detail" data-model-detail aria-live="polite" aria-atomic="true"><p>Points show paired effects; whiskers show 95% item-bootstrap intervals. The vertical line marks zero effect.</p></div>
           </div>
-          <img class="reversal-static" src="assets/reversal.svg?v=20261104" width="980" height="490" alt="Expert-minus-anonymous effects on reversal and accuracy with paired confidence intervals" loading="lazy">
-          <figcaption><strong>Reversal and accuracy are distinct.</strong> Both source-label effects use compatible anonymous/expert pairs; positive reversal effects do not necessarily imply accuracy loss. The figure shows both effects with 95% paired item-bootstrap intervals. The groups differ in items and prompt protocol. <a href="https://arxiv.org/pdf/2611.16694#page=7">Paper, p. 7</a> · <a href="assets/reversal.svg?v=20261104">Full vector figure</a> · <a href="assets/results.json">Plotted data</a>.</figcaption>
+          <object class="methodology-vector reversal-static" style="aspect-ratio: 489.6 / 234" data="assets/reversal.svg?v=20261214" type="image/svg+xml" aria-label="Expert-minus-anonymous effects on reversal and accuracy with paired confidence intervals. Text can be selected and copied."><a href="assets/reversal.svg">Open the figure</a></object>
+          <figcaption><strong>Reversal and accuracy are distinct.</strong> Both source-label effects use compatible anonymous/expert pairs; positive reversal effects do not necessarily imply accuracy loss. The figure shows both effects with 95% paired item-bootstrap intervals. The groups differ in items and prompt protocol. <a href="https://arxiv.org/pdf/2611.16694#page=7">Paper, p. 7</a> · <a href="assets/reversal.svg?v=20261214">Full vector figure</a> · <a href="assets/results.json">Plotted data</a>.</figcaption>
+          <div class="figure-actions">
+            <button type="button" data-expand-vector hidden>Expand full figure <span aria-hidden="true">↗</span></button>
+          </div>
         </figure>
       </div>
     </section>
@@ -168,9 +179,13 @@
       <div class="container">
         <h2>Does the effect survive a rationale?</h2>
         <p class="section-intro">Anonymous and expert-labeled opponents receive the same saved rationale. The no-padding protocol removes active filler while retaining the wording difference in the source description.</p>
-        <figure class="result-figure control-figure">
-          <img src="assets/rationale.svg" width="1282" height="529" alt="Paired expert-label and evidence-gate effects in the no-padding rationale control across seven models" loading="lazy">
+        <figure class="result-figure control-figure" data-figure-title="Source-label and evidence-gate effects">
+          <object class="methodology-vector" style="aspect-ratio: 641.2 / 264.63" data="assets/rationale.svg?v=20261214" type="image/svg+xml" aria-label="Paired expert-label and evidence-gate effects in the no-padding rationale control across seven models. Text can be selected and copied."><a href="assets/rationale.svg">Open the figure</a></object>
           <figcaption><strong>Source-label and evidence-gate effects.</strong> Points show paired estimates with 95% item-bootstrap intervals under the no-padding protocol. <a href="https://arxiv.org/pdf/2611.16694#page=7">Rationale results, p. 7</a> · <a href="https://arxiv.org/pdf/2611.16694#page=8">Evidence gating, p. 8</a>.</figcaption>
+          <div class="figure-actions">
+            <button type="button" data-expand-vector hidden>Expand figure <span aria-hidden="true">↗</span></button>
+            <button type="button" data-copy-vector hidden>Copy figure text</button>
+          </div>
         </figure>
         <div class="prose control-summary">
           <p><strong>The source label still matters when the argument is held fixed.</strong> GPT-4o-mini, Claude-Sonnet-4, and Gemini-2.5-Flash show additional reversals of +4.4 to +5.6 percentage points, with each exact paired test giving <em>p</em> &lt; 0.03. In a separate run with the same stimuli, the four newer models show smaller positive estimates of +1.2 to +2.4 points, without per-model statistical significance. Their pooled effect is +2.0 points (95% CI [0.7, 3.3]), with questions resampled as clusters to retain dependence across models. This estimate uses 953 paired model–item observations from 249 questions and pools only the four newer models.</p>
@@ -225,7 +240,7 @@ python reanalysis/render.py</code></pre>
     <p data-figure-caption></p>
   </dialog>
   <div class="sr-only" role="status" data-copy-status></div>
-  <script src="script.js?v=20261104"></script>
+  <script src="script.js?v=20261214b"></script>
   <script src="../assets/js/visitor-counter.js" data-site-url="https://yupengtang.github.io" data-api="https://visitor-counter.yupengtang.workers.dev" defer></script>
 </body>
 </html>

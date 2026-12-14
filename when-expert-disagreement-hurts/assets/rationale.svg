@@ -1,5 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="641.19625pt" height="264.62875pt" viewBox="0 0 641.19625 264.62875" version="1.2">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="100%" height="100%" viewBox="0 0 641.19625 264.62875" version="1.2">
+<title>Rationale control</title>
+<style>.figure-text text { fill: transparent; font-family: Arial, Helvetica, sans-serif; white-space: pre; cursor: text; user-select: text; -webkit-user-select: text; } .figure-text text::selection { fill: transparent; background: rgba(64, 140, 230, .32); }</style>
 <defs>
 <g>
 <symbol overflow="visible" id="glyph0-0">
@@ -589,5 +591,30 @@
   <use xlink:href="#glyph1-6" x="537.174413" y="16.30213"/>
   <use xlink:href="#glyph1-4" x="541.871823" y="16.30213"/>
 </g>
+</g>
+<g class="figure-text">
+<text x="165.59 173.17 180.26 187.87 195.24 200.16 204.86 208.67 218.71 222.52 229.87 237.47 244.80 252.40 259.49 271.16 278.50 286.10" y="16.30" font-size="12">Expert − anonymous</text>
+<text x="31.61 39.35 45.37 50.57 54.17 60.52 66.81 70.41 80.14 82.91 89.24" y="35.38" font-size="10">GPT-4o-mini</text>
+<text x="8.60 15.57 18.34 24.46 30.79 37.14 43.28 46.88 53.22 59.33 65.67 72.00 78.14 82.05 85.66" y="66.36" font-size="10">Claude-Sonnet-4</text>
+<text x="7.24 14.98 21.12 30.84 33.62 39.95 42.73 46.33 52.68 55.86 62.21 65.82 71.56 74.33 80.46 85.66" y="97.34" font-size="10">Gemini-2.5-Flash</text>
+<text x="25.68 33.42 39.44 44.64 48.24 54.59 57.77 64.12 67.73 71.64 77.78 81.71 85.82" y="128.32" font-size="10">GPT-5.6-terra</text>
+<text x="49.04 56.78 60.66 66.77 72.56 76.16 82.51 85.69" y="159.30" font-size="10">Grok-4.5</text>
+<text x="7.24 14.98 21.12 30.84 33.62 39.95 42.73 46.33 52.68 55.86 62.21 65.82 71.56 74.33 80.46 85.66" y="190.28" font-size="10">Gemini-3.6-Flash</text>
+<text x="8.25 15.22 18.00 24.12 30.45 36.79 42.93 46.80 54.66 61.00 67.33 72.54 76.14 82.49 85.67" y="221.26" font-size="10">Claude-Opus-4.8</text>
+<text x="134.92" y="241.34" font-size="10">0</text>
+<text x="180.18" y="241.34" font-size="10">2</text>
+<text x="225.44" y="241.34" font-size="10">4</text>
+<text x="270.70" y="241.34" font-size="10">6</text>
+<text x="315.96" y="241.34" font-size="10">8</text>
+<text x="129.99 136.49 142.63 148.54 154.68 158.79 163.99 170.11 172.89 176.06 182.41 185.18 188.70 192.21 198.35 202.24 208.38 214.71 220.20 226.35 229.52 233.42 239.76 245.90 249.78 255.28 261.42 267.75 271.66 277.78 284.13 290.27 293.44 299.78 305.89 308.67 315.00 318.92 324.12" y="254.99" font-size="10">Reversal difference (percentage points)</text>
+<text x="457.11 466.40 473.75 478.44 485.81 489.63 499.67 503.48 511.08 518.41 522.22 529.83 537.17 541.87" y="16.30" font-size="12">Gate − no gate</text>
+<text x="392.87 401.24" y="241.34" font-size="10">−6</text>
+<text x="429.57 437.94" y="241.34" font-size="10">−4</text>
+<text x="466.28 474.64" y="241.34" font-size="10">−2</text>
+<text x="507.16" y="241.34" font-size="10">0</text>
+<text x="543.87" y="241.34" font-size="10">2</text>
+<text x="580.57" y="241.34" font-size="10">4</text>
+<text x="617.28" y="241.34" font-size="10">6</text>
+<text x="404.20 410.70 416.84 422.75 428.89 433.00 438.20 444.32 447.10 450.27 456.62 459.39 462.91 466.42 472.56 476.45 482.59 488.92 494.41 500.56 503.73 507.63 513.97 520.11 523.99 529.49 535.63 541.96 545.87 551.99 558.34 564.48 567.65 573.99 580.10 582.88 589.21 593.13 598.33" y="254.99" font-size="10">Reversal difference (percentage points)</text>
 </g>
 </svg>

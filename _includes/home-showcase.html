@@ -13,38 +13,36 @@
 
 <section class="home-selected" aria-labelledby="selected-heading">
   <div class="showcase-heading">
-    <div><span class="eyebrow">From model behavior to working systems</span><h2 id="selected-heading">Selected work</h2></div>
+    <div><h2 id="selected-heading">Research</h2></div>
     <a href="{{ '/portfolio/' | relative_url }}">All projects <span aria-hidden="true">&nearr;</span></a>
   </div>
-  <a class="research-feature" href="{{ '/when-expert-disagreement-hurts/' | relative_url }}">
-    <div class="research-feature-copy">
-      <span class="feature-label">NeurIPS 2026 <span class="accepted-label">Accepted</span></span>
-      <h3>When Expert Disagreement Hurts</h3>
-      <p>How perceived expertise changes LLM decisions, even when the evidence stays the same.</p>
-      <span class="feature-link">Explore the research <span aria-hidden="true">&nearr;</span></span>
+  <article class="paper-card">
+    <a class="paper-figure" href="{{ '/when-expert-disagreement-hurts/' | relative_url }}" tabindex="-1"><img src="{{ '/when-expert-disagreement-hurts/assets/methodology.svg' | relative_url }}" alt="Study design: each model answers once, then revises after neutral, anonymous, or expert-labeled feedback with the evidence unchanged" loading="lazy"></a>
+    <div class="paper-info">
+      <h3><a href="{{ '/when-expert-disagreement-hurts/' | relative_url }}">When Expert Disagreement Hurts: Prestige and Selectivity in LLM Decision Revision</a></h3>
+      <p><strong>Yupeng Tang</strong>, Mingfeng Lin</p>
+      <p>Conference on Neural Information Processing Systems (<strong>NeurIPS</strong>), 2026</p>
+      <p class="paper-links"><a href="https://arxiv.org/abs/2611.16694">paper</a> / <a href="{{ '/when-expert-disagreement-hurts/' | relative_url }}">project page</a> / <a href="https://github.com/yupengtang/when-expert-disagreement-hurts">code</a></p>
     </div>
-    <div class="evidence-visual" aria-hidden="true">
-      <span class="evidence-caption">Same evidence</span>
-      <span class="evidence-line"></span>
-      <div><span>Source expertise</span><i>&darr;</i><strong>Decision revision</strong></div>
+  </article>
+  <article class="paper-card">
+    <a class="paper-figure" href="{{ '/worldtriage/' | relative_url }}" tabindex="-1"><img src="{{ '/worldtriage/static/overview.svg' | relative_url }}" alt="WorldTriage overview: corrupted evidence is routed to a matched repair or left unchanged before the world model predicts" loading="lazy"></a>
+    <div class="paper-info">
+      <h3><a href="{{ '/worldtriage/' | relative_url }}">WorldTriage: Typed Evidence Repair for Multimodal World Models</a></h3>
+      <p><strong>Yupeng Tang</strong></p>
+      <p>AAAI Conference on Artificial Intelligence (<strong>AAAI</strong>), 2027</p>
+      <p class="paper-links"><a href="https://arxiv.org/abs/2612.18338">paper</a> / <a href="{{ '/worldtriage/' | relative_url }}">project page</a> / <a href="https://github.com/yupengtang/worldtriage">code</a></p>
     </div>
-  </a>
-  <div class="home-projects">
-    <a class="home-project" href="{{ '/portfolio/portfolio-4/' | relative_url }}">
-      {% include project-schematic.html kind="video" %}
-      <span class="feature-label">Distributed inference</span>
-      <h3>Wan2.2 Video on 8&times;H100</h3>
-      <p>Multi-GPU video generation with FSDP and Ulysses sequence parallelism; generating at 360p and upscaling cut a 5 s 720p clip from 284 s to about 100 s.</p>
-      <span class="feature-link">View project <span aria-hidden="true">&nearr;</span></span>
-    </a>
-    <a class="home-project" href="{{ '/portfolio/portfolio-3/' | relative_url }}">
-      {% include project-schematic.html kind="serving" %}
-      <span class="feature-label">Production inference</span>
-      <h3>FLUX.1-schnell on H100</h3>
-      <p>A 12B diffusion transformer in production at GMI Cloud: about 30 s to 1.6 s per image.</p>
-      <span class="feature-link">View project <span aria-hidden="true">&nearr;</span></span>
-    </a>
-  </div>
+  </article>
+  <article class="paper-card">
+    <a class="paper-figure" href="{{ '/eventbound-lit/' | relative_url }}" tabindex="-1"><img src="{{ '/eventbound-lit/assets/overview.svg' | relative_url }}" alt="EventBound-Lit overview: typed sentence gaps, scores from 33 language models, and a surface-only classifier as the control" loading="lazy"></a>
+    <div class="paper-info">
+      <h3><a href="{{ '/eventbound-lit/' | relative_url }}">EventBound-Lit: What Do Narrative Transition Scores Measure?</a></h3>
+      <p><strong>Yupeng Tang</strong></p>
+      <p>AAAI Conference on Artificial Intelligence (<strong>AAAI</strong>), 2027</p>
+      <p class="paper-links"><a href="https://arxiv.org/abs/2612.18339">paper</a> / <a href="{{ '/eventbound-lit/' | relative_url }}">project page</a> / <a href="https://github.com/yupengtang/eventbound-lit">code</a></p>
+    </div>
+  </article>
   <a class="upstream-strip" href="{{ '/portfolio/#opensource-heading' | relative_url }}">
     <span class="eyebrow">Contributing upstream</span>
     <span>PyTorch <i>&middot;</i> Hugging Face <i>&middot;</i> Google <i>&middot;</i> Liger-Kernel <i>&middot;</i> Axolotl</span>

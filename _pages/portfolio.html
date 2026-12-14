@@ -8,13 +8,71 @@ author_profile: true
 {% include base_path %}
 
 <p class="portfolio-intro">
-  Selected open-source contributions and engineering projects in ML systems, inference infrastructure, and applied AI.
+  Published research, selected open-source contributions, and engineering projects in ML systems, inference infrastructure, and applied AI.
 </p>
 
 <nav class="portfolio-jumps" aria-label="Portfolio sections">
+  <a href="#research-heading">Research <span aria-hidden="true">&darr;</span></a>
   <a href="#opensource-heading">Open source <span aria-hidden="true">&darr;</span></a>
   <a href="#projects-heading">Selected projects <span aria-hidden="true">&darr;</span></a>
 </nav>
+
+<section class="research-section" aria-labelledby="research-heading">
+  <div class="portfolio-section-header scroll-reveal">
+    <h2 id="research-heading">Research</h2>
+    <p>First-author papers at NeurIPS and AAAI, each with its own project page.</p>
+  </div>
+
+  <div class="portfolio-grid">
+    <a href="{{ base_path }}/when-expert-disagreement-hurts/" class="portfolio-card pc-violet scroll-reveal">
+      <div class="pc-header">
+        <span class="pc-number">01</span>
+        <span class="pc-type">NeurIPS 2026</span>
+      </div>
+      <h3 class="pc-title">When Expert Disagreement Hurts: Prestige and Selectivity in LLM Decision Revision</h3>
+      <p class="pc-excerpt">How perceived expertise changes LLM decisions, even when the evidence stays the same.</p>
+      <div class="pc-metrics">
+        <span class="pc-metric"><strong>1,989</strong> decisions</span>
+        <span class="pc-metric"><strong>16.1 pts</strong> largest accuracy drop</span>
+      </div>
+      <div class="pc-tags">
+        <span>LLM reliability</span><span>Decision revision</span>
+      </div>
+    </a>
+
+    <a href="{{ base_path }}/worldtriage/" class="portfolio-card pc-sky scroll-reveal">
+      <div class="pc-header">
+        <span class="pc-number">02</span>
+        <span class="pc-type">AAAI 2027</span>
+      </div>
+      <h3 class="pc-title">WorldTriage: Typed Evidence Repair for Multimodal World Models</h3>
+      <p class="pc-excerpt">Finds what went wrong in a frozen world model's input, then repairs it or leaves it alone, with no retraining.</p>
+      <div class="pc-metrics">
+        <span class="pc-metric"><strong>39.6% &rarr; 51.8%</strong> audio R@1</span>
+        <span class="pc-metric"><strong>73.0% &rarr; 77.4%</strong> video R@1</span>
+      </div>
+      <div class="pc-tags">
+        <span>World models</span><span>Test-time repair</span>
+      </div>
+    </a>
+
+    <a href="{{ base_path }}/eventbound-lit/" class="portfolio-card pc-teal scroll-reveal">
+      <div class="pc-header">
+        <span class="pc-number">03</span>
+        <span class="pc-type">AAAI 2027</span>
+      </div>
+      <h3 class="pc-title">EventBound-Lit: What Do Narrative Transition Scores Measure?</h3>
+      <p class="pc-excerpt">Tests whether language model surprise tracks changes in a story or just changes in wording.</p>
+      <div class="pc-metrics">
+        <span class="pc-metric"><strong>33</strong> open models</span>
+        <span class="pc-metric"><strong>1,301</strong> sentence gaps</span>
+      </div>
+      <div class="pc-tags">
+        <span>LLM evaluation</span><span>Narrative understanding</span>
+      </div>
+    </a>
+  </div>
+</section>
 
 <section class="opensource-section" aria-labelledby="opensource-heading">
   <div class="portfolio-section-header scroll-reveal">
