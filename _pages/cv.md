@@ -33,6 +33,7 @@ Selected Publications
 ======
 
 * **Y. Tang** and M. Lin. “[When Expert Disagreement Hurts: Prestige and Selectivity in LLM Decision Revision](https://arxiv.org/abs/2611.16694).” *Advances in Neural Information Processing Systems (NeurIPS)*, 2026.
+* **Y. Tang**. “Oracle Coverage Can Reverse Rankings: Finite-Budget Identification in Test-Time Scaling.” *International Conference on Learning Representations (ICLR)*, 2027.
 * **Y. Tang**. “[WorldTriage: Typed Evidence Repair for Multimodal World Models](https://arxiv.org/abs/2612.18338).” *Proceedings of the AAAI Conference on Artificial Intelligence (AAAI)*, 2027.
 * **Y. Tang**. “[EventBound-Lit: What Do Narrative Transition Scores Measure?](https://arxiv.org/abs/2612.18339)” *Proceedings of the AAAI Conference on Artificial Intelligence (AAAI)*, 2027.
 

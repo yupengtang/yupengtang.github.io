@@ -177,7 +177,6 @@ html { background: var(--bg-base); }
 .home-about .intro-text { font-size: 0.89rem; line-height: 1.8; margin: 0 0 1rem; }
 
 .research-section { margin-bottom: 2.4rem; }
-.research-section .portfolio-card:first-child { grid-column: 1 / -1; }
 
 /* Native disclosure preserves all upstream detail and keyboard interaction. */
 .portfolio-jumps { display: flex; flex-wrap: wrap; gap: 0.5rem; margin: -0.8rem 0 2rem; }
